@@ -1,0 +1,37 @@
+{
+  "project": "PRISMA-IA",
+  "classes": [
+    "bacteria",
+    "fungo",
+    "microplastico"
+  ],
+  "seed": 20260828,
+  "split": "70% train / 15% val / 15% test (approximately)",
+  "counts": {
+    "bacteria": [
+      251,
+      54,
+      54
+    ],
+    "fungo": [
+      251,
+      54,
+      54
+    ],
+    "microplastico": [
+      279,
+      60,
+      60
+    ]
+  },
+  "totals": {
+    "bacteria": 359,
+    "fungo": 359,
+    "microplastico": 399
+  },
+  "source_notes": [
+    "Bacteria: bacteria.zip; exact duplicate files removed, leaving 359 unique images.",
+    "Fungo: DeFungi zip; 359 images selected, balanced across H1/H2/H3/H5/H6 (72,72,72,72,71).",
+    "Microplastic: microplastic_100 YOLOv11 zip; exact duplicate image removed, leaving 399 unique images. YOLO annotation files were not included because this version is for EfficientNet image classification."
+  ]
+}
